@@ -70,12 +70,12 @@ MCP, and Docker.
 ### Recent open-source pull requests
 
 <!-- prs:start -->
-- [fix: remove MovieGenre and replace regex filters with Where](https://github.com/EfeDurmaz16/MoviesMicroservices/pull/7) on **EfeDurmaz16/MoviesMicroservices**
-- [fix(agent-server): fail closed when settings.json is unreadable](https://github.com/OpenHands/software-agent-sdk/pull/6435) on **OpenHands/software-agent-sdk**
-- [Support wildcards in instance-to-host transfers](https://github.com/canonical/multipass/pull/5096) on **canonical/multipass**
-- [fix(skills): treat run_skill as a delegation wrapper](https://github.com/docker/docker-agent/pull/4915) on **docker/docker-agent**
-- [refactor(catalog): add api_flavor classification](https://github.com/docker/docker-agent/pull/4818) on **docker/docker-agent**
-- [fix(session): persist sub-sessions with existing rows](https://github.com/docker/docker-agent/pull/4903) on **docker/docker-agent**
+- [Memory search: two-letter words like AI and Go count](https://github.com/taskdeskdev/taskdesk/pull/2482) on **taskdeskdev/taskdesk**
+- [Segmented: a squeezed tab truncates its label instead of spilling over](https://github.com/taskdeskdev/taskdesk/pull/2937) on **taskdeskdev/taskdesk**
+- [Fork: a copied done card brings its open to-dos along](https://github.com/taskdeskdev/taskdesk/pull/2866) on **taskdeskdev/taskdesk**
+- [File view: a file that is not UTF-8 reads as binary, not lossy text](https://github.com/taskdeskdev/taskdesk/pull/2857) on **taskdeskdev/taskdesk**
+- [Agent loop: a fork cuts the session at the chosen message](https://github.com/taskdeskdev/taskdesk/pull/2842) on **taskdeskdev/taskdesk**
+- [New mail: contact suggestions find accented names typed without accents](https://github.com/taskdeskdev/taskdesk/pull/2510) on **taskdeskdev/taskdesk**
 <!-- prs:end -->
 
 <p align="center">
