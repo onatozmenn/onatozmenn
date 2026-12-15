@@ -6,66 +6,107 @@
 
 # Onat Özmen
 
-**I build AI products from start to finish.** I work on infrastructure for AI
-agents and on tools for health, law, and real estate. My work covers data,
-evaluation, backend, interface, and deployment.
+I'm a Computer Technology and Information Systems student at Bilkent University
+in Ankara, graduating in June 2027. I build AI tools that can show their work:
+legal answers tied to real case numbers, drug information pulled from official
+sources, and agents that fail closed when something is wrong.
 
-I currently build **Muddei**, a verifiable legal research platform, and **Deed**,
-a contract-first programming language for agents. I also contribute to
-**OpenHands**, with 15 merged pull requests across its agent SDK, extensions,
-and automation.
+Right now most of my time goes into **Muddei** and **Deed**. Earlier I interned
+at Microsoft twice: in 2025 I worked on a RAG product search
+platform, [ZintelAI](https://github.com/onatozmenn/zintelai), with Azure OpenAI,
+and in 2026 I built agent solutions with the Microsoft 365 Agents Toolkit and
+Copilot Chat.
 
-Before this, I worked at Microsoft. I built agent solutions with M365 Agents
-Toolkit and Copilot Chat. I also built RAG search with Azure OpenAI.
-I study CTIS at Bilkent University. I expect to graduate in 2027.
+### Projects
 
-### What I build
-
-- **[Muddei](https://muddei.com)**: a verifiable legal research platform for
-  Turkish law. It keeps every answer tied to its source. Built with Python and
-  TypeScript.
-- **[Deed](https://github.com/deed-lang/deed)**: a contract-first language for
-  agents. A function signature is a promise. The compiler checks it. Built with
-  Rust.
-- **[KlinikMCP](https://github.com/onatozmenn/klinik-mcp)**: 18 tools that use
-  10 or more official sources for Turkish drug, interaction, and reimbursement
-  data. The server helps doctors and pharmacists. Built with Python, FastMCP,
-  and Docker.
-- **[sold](https://github.com/onatozmenn/sold)**: UYAP auction data with source
-  tracking. The project also has an atlas that compares court appraisals with
-  final sale prices for Turkish property valuation. Built with Python and
-  econometric models.
-- **[Audio Transcription](https://audio-transcription.app)**: privacy-first
-  transcription. It runs locally in the browser on desktop. It uses a secure
-  cloud fallback on mobile. Built with Next.js and TypeScript.
-- **[Atlas](https://github.com/atlas-depot/atlas)**: a personal assistant for
-  scattered context. This is our graduation project. I built the WorkOS browser
-  sign-in and the protected API session boundary. Built with TypeScript, React,
-  and Hono.
+- **[Muddei](https://muddei.com)**: Turkish legal research. One router searches
+  Yargıtay and Danıştay decisions, AYM rulings, legislation and regulators such
+  as Rekabet, KVKK and BDDK, then returns numbered sources. Answers pass through
+  a citation audit that looks up each case number and shows the closest matching
+  passage; if the audit is still not clean after one limited repair, the answer
+  is not shown. A private vault (Kasa) and workspaces handle a lawyer's own
+  documents. Python, FastAPI, TypeScript.
+- **[Deed](https://github.com/deed-lang/deed)**: a programming language for code
+  that agents write and humans review. A function's signature states its
+  contracts, the effects it may perform and the capabilities it needs, so the
+  compiler can refuse a program that reaches outside its authority. The Rust
+  toolchain ships as one binary with an interpreter, a WebAssembly backend, a
+  formatter, a test runner, a language server and `deed mcp`, an MCP server that
+  lets a coding agent ask the compiler the same questions an editor would.
+  `deed test` generates property tests from contracts, and `deed review` returns
+  a receipt when a patch adds authority or weakens a promise.
+- **[KlinikMCP](https://github.com/onatozmenn/klinik-mcp)**: an MCP server for
+  Turkish doctors and pharmacists. Its 18 tools cover TİTCK records and patient
+  leaflets, SGK reimbursement and equivalents, foreign supply, drug labels,
+  interactions and creatinine clearance, using official sources including TİTCK,
+  SGK, openFDA, NLM RxClass, PubMed and DDInter. Python, FastMCP, Docker.
+- **[sold](https://github.com/onatozmenn/sold)**: a provenance-aware toolkit for
+  Turkish property research. It brings UYAP judicial auction records and
+  official TCMB and TÜİK series together, and its Sale Atlas sets court
+  appraisal values next to final sale prices. A separate structural prototype
+  models negotiated resale prices with generalized Nash bargaining and documents
+  its assumptions and limits. Python.
+- **[Audio Transcription](https://audio-transcription.app)**: free transcription
+  with no sign-up. On desktop the audio stays in the browser and runs locally on
+  WebGPU (Moonshine for English, Whisper Small for other languages) with a WASM
+  fallback. On mobile a cloud fallback handles long recordings and deletes the
+  temporary audio after the result comes back. 12 languages, 9 file formats,
+  exports to TXT, JSON, DOCX and PDF. Next.js, React, TypeScript.
+- **[Atlas](https://github.com/atlas-depot/atlas)**: our graduation project, a
+  personal assistant for notes, connected sources and useful memory. I built the
+  WorkOS browser sign-in and the protected API session boundary, the notes and
+  account lifecycle, projection of notes into source-addressable passages, and
+  follow-up conversations that stay inside a bounded, source-safe context.
+  React, TypeScript, Hono, PostgreSQL.
 
 ### Open source
 
-- **[OpenHands](https://github.com/OpenHands)**: 15 merged pull requests across
-  the core repo, software-agent-sdk, extensions, and automation. I worked on
-  agent server lifecycle, MCP startup resilience, ACP isolation, and settings
-  behavior. [See the pull requests](https://github.com/search?q=author%3Aonatozmenn+org%3AOpenHands+type%3Apr&s=created&o=desc).
+I like fixing the unglamorous edges of tools I use. Most of my PRs start from
+reading the code and noticing that one path handles a case and its sibling does
+not.
+
+- **[OpenHands](https://github.com/search?q=author%3Aonatozmenn+org%3AOpenHands+type%3Apr+is%3Amerged)**:
+  17 merged PRs across `OpenHands`, `software-agent-sdk`, `extensions` and
+  `docs`. The work is mostly agent lifecycle and failure handling: keeping a
+  conversation alive when an MCP server fails to start, failing closed when
+  `settings.json` cannot be read, adding a stop operation for a single Bash
+  command, forwarding ACP data-dir isolation, shipping the browser recording
+  helpers in the Python wheel, and prompt-based evaluation for hooks.
+- **[taskdesk](https://github.com/taskdeskdev/taskdesk)**: 37 merged PRs in
+  December 2026. The fixes are small and concrete: non-UTF-8 files open as
+  binary instead of lossy text, an emoji before a search match no longer shifts
+  the highlight, IME composition no longer closes the New group in to-dos, a
+  forked session cuts at the chosen message, undo restores the previous time
+  zone, handover carries open to-dos and worker tasks to the new owner, and
+  contact suggestions find accented names typed without accents. I also added
+  unit tests for several helpers in `kit/lib`.
+- **[docker/docker-agent](https://github.com/docker/docker-agent)**: 5 merged
+  PRs, including persisting sub-sessions alongside existing session rows,
+  treating `run_skill` as a delegation wrapper, adding API flavor
+  classification to the provider catalog, and opt-in compatibility probes for
+  message merging.
 - **[modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk/pull/1049)**:
-  bounded the incoming line buffer in AsyncRwTransport. This prevents memory
-  exhaustion from an unterminated line. Merged.
+  bounded the incoming line buffer in `AsyncRwTransport`, so an unterminated
+  line cannot exhaust memory.
 - **[canonical/multipass](https://github.com/canonical/multipass/pull/5096)**:
-  wildcard support in instance-to-host transfers. C++, 500 or more lines.
-  In review.
+  added wildcard support to instance-to-host transfers in C++.
+- Smaller merged fixes landed in
+  [elastic/cli](https://github.com/elastic/cli/pull/690),
+  [Haystack](https://github.com/deepset-ai/haystack/pull/12155),
+  [astron-agent](https://github.com/iflytek/astron-agent/pull/1552),
+  [praxis-proxy/ai](https://github.com/praxis-proxy/ai/pull/438) and
+  [Glorisk](https://github.com/zeynepdorukk/Glorisk/pull/2). I also have open
+  PRs in LiteLLM and elastic/cli.
 
-### Technologies
+### Tools
 
-I work with Rust, Python, TypeScript, Go, C++, C#, PostgreSQL, Azure OpenAI,
-MCP, and Docker.
+Python, TypeScript, Rust and Go are what I use most, with C# and C++ when a
+project calls for them. Day to day that means FastAPI, React, Next.js,
+PostgreSQL, Docker, MCP and Azure OpenAI.
 
 ### Contact
 
-[Portfolio](https://onatozmenn.github.io/)
-[LinkedIn](https://www.linkedin.com/in/onat-ozmen/)
-[Email](mailto:onatozmen44@gmail.com)
+[Portfolio](https://onatozmenn.github.io/) · [LinkedIn](https://www.linkedin.com/in/onat-ozmen/) · [Email](mailto:onatozmen44@gmail.com)
 
 ### Recent open-source pull requests
 
