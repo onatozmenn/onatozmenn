@@ -7,16 +7,25 @@
 # Onat Özmen
 
 I'm Onat Özmen, an Information Systems and Technologies student at Bilkent
-University in Ankara, graduating in June 2027. I wrote Deed, a programming
-language in Rust, and I like the parts of software that are hard to fake:
-compilers, transport buffers, and the edge cases that only show up when
-something goes wrong.
+University in Ankara, graduating in June 2027. I like the parts of software that
+are hard to fake: compilers, transport buffers, and the edge cases that only
+show up when something goes wrong.
 
-Most of my free time goes to open source and Atlas, our graduation project. So
-far 75 of my pull requests have been merged across 17 projects, including
-OpenHands, Docker's agent runtime, taskdesk and Multipass. I've also interned at
-Microsoft twice: on RAG search with Azure OpenAI in 2025, and on agent solutions
-with the Microsoft 365 Agents Toolkit and Copilot Chat in 2026.
+AI started for me at Microsoft. In 2025 I interned there on an external project,
+building [ZintelAI](https://github.com/onatozmenn/zintelai), an end-to-end RAG
+product search platform on Azure OpenAI. It was my first real AI project, and it
+is where I learned how retrieval, embeddings and the rest of a RAG stack fit
+together.
+
+That internship made me want to go deeper, so I did: I wrote Deed, a programming
+language in Rust, built Muddei and the projects below, and started fixing things
+in other people's code. Since then 75 of my pull requests have been merged
+across 17 open-source projects, including OpenHands, Docker's agent runtime,
+taskdesk and Multipass.
+
+In 2026 I went back to Microsoft for a second internship, this time building
+agent solutions with the Microsoft 365 Agents Toolkit and Copilot Chat. Most of
+my free time now goes to open source and Atlas, our graduation project.
 
 ### Projects
 
