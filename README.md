@@ -6,8 +6,8 @@
 
 # Onat Özmen
 
-I'm a Computer Technology and Information Systems student at Bilkent University
-in Ankara, graduating in June 2027. I build AI tools that can show their work:
+I'm an Information Systems and Technologies student at Bilkent University in
+Ankara, graduating in June 2027. I build AI tools that can show their work:
 legal answers tied to real case numbers, drug information pulled from official
 sources, and agents that fail closed when something is wrong.
 
