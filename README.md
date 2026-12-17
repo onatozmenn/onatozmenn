@@ -121,12 +121,12 @@ PostgreSQL, Docker, MCP and Azure OpenAI.
 ### Recent open-source pull requests
 
 <!-- prs:start -->
-- [Memory search: two-letter words like AI and Go count](https://github.com/taskdeskdev/taskdesk/pull/2482) on **taskdeskdev/taskdesk**
-- [Segmented: a squeezed tab truncates its label instead of spilling over](https://github.com/taskdeskdev/taskdesk/pull/2937) on **taskdeskdev/taskdesk**
-- [Fork: a copied done card brings its open to-dos along](https://github.com/taskdeskdev/taskdesk/pull/2866) on **taskdeskdev/taskdesk**
-- [File view: a file that is not UTF-8 reads as binary, not lossy text](https://github.com/taskdeskdev/taskdesk/pull/2857) on **taskdeskdev/taskdesk**
-- [Agent loop: a fork cuts the session at the chosen message](https://github.com/taskdeskdev/taskdesk/pull/2842) on **taskdeskdev/taskdesk**
-- [New mail: contact suggestions find accented names typed without accents](https://github.com/taskdeskdev/taskdesk/pull/2510) on **taskdeskdev/taskdesk**
+- [Inbox: keep the Connectors shortcut with its parentheses on one line](https://github.com/taskdeskdev/taskdesk/pull/3738) on **taskdeskdev/taskdesk**
+- [Sidebar: keep the Taskdesk name whole at the 200 px minimum width](https://github.com/taskdeskdev/taskdesk/pull/3736) on **taskdeskdev/taskdesk**
+- [Connectors: wrap the catalog group chips instead of hiding them in a scroll row](https://github.com/taskdeskdev/taskdesk/pull/3730) on **taskdeskdev/taskdesk**
+- [Voice shortcuts: show Super/Win as Win or Super, not Ctrl](https://github.com/taskdeskdev/taskdesk/pull/3732) on **taskdeskdev/taskdesk**
+- [Handover: mark remaining continuation notes as resumes](https://github.com/taskdeskdev/taskdesk/pull/4175) on **taskdeskdev/taskdesk**
+- [Inbox: clear the session reminder when the Gmail mirror ends a snooze](https://github.com/taskdeskdev/taskdesk/pull/4114) on **taskdeskdev/taskdesk**
 <!-- prs:end -->
 
 <p align="center">
