@@ -121,12 +121,12 @@ PostgreSQL, Docker, MCP and Azure OpenAI.
 ### Recent open-source pull requests
 
 <!-- prs:start -->
-- [Inbox: keep the Connectors shortcut with its parentheses on one line](https://github.com/taskdeskdev/taskdesk/pull/3738) on **taskdeskdev/taskdesk**
-- [Sidebar: keep the Taskdesk name whole at the 200 px minimum width](https://github.com/taskdeskdev/taskdesk/pull/3736) on **taskdeskdev/taskdesk**
-- [Connectors: wrap the catalog group chips instead of hiding them in a scroll row](https://github.com/taskdeskdev/taskdesk/pull/3730) on **taskdeskdev/taskdesk**
-- [Voice shortcuts: show Super/Win as Win or Super, not Ctrl](https://github.com/taskdeskdev/taskdesk/pull/3732) on **taskdeskdev/taskdesk**
-- [Handover: mark remaining continuation notes as resumes](https://github.com/taskdeskdev/taskdesk/pull/4175) on **taskdeskdev/taskdesk**
-- [Inbox: clear the session reminder when the Gmail mirror ends a snooze](https://github.com/taskdeskdev/taskdesk/pull/4114) on **taskdeskdev/taskdesk**
+- [CI: a desktop module loaded by createRequire selects the tests of its loader](https://github.com/dreamshiftdev/dreamshift/pull/6144) on **dreamshiftdev/dreamshift**
+- [Inbox: a quoted name with an escaped quote is not split](https://github.com/dreamshiftdev/dreamshift/pull/6131) on **dreamshiftdev/dreamshift**
+- [Composer: a dragged image chip never lands inside another label](https://github.com/dreamshiftdev/dreamshift/pull/6066) on **dreamshiftdev/dreamshift**
+- [Residential IP: a trial puts its helpers back when it ends](https://github.com/dreamshiftdev/dreamshift/pull/6109) on **dreamshiftdev/dreamshift**
+- [Catalog: a name on a shared host keeps no domain rank](https://github.com/dreamshiftdev/dreamshift/pull/6106) on **dreamshiftdev/dreamshift**
+- [Speech: keep a cloud error whole at its 200-character limit](https://github.com/dreamshiftdev/dreamshift/pull/5562) on **dreamshiftdev/dreamshift**
 <!-- prs:end -->
 
 <p align="center">
