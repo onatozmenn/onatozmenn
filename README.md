@@ -121,12 +121,12 @@ PostgreSQL, Docker, MCP and Azure OpenAI.
 ### Recent open-source pull requests
 
 <!-- prs:start -->
-- [CI: a desktop module loaded by createRequire selects the tests of its loader](https://github.com/dreamshiftdev/dreamshift/pull/6144) on **dreamshiftdev/dreamshift**
-- [Inbox: a quoted name with an escaped quote is not split](https://github.com/dreamshiftdev/dreamshift/pull/6131) on **dreamshiftdev/dreamshift**
-- [Composer: a dragged image chip never lands inside another label](https://github.com/dreamshiftdev/dreamshift/pull/6066) on **dreamshiftdev/dreamshift**
-- [Residential IP: a trial puts its helpers back when it ends](https://github.com/dreamshiftdev/dreamshift/pull/6109) on **dreamshiftdev/dreamshift**
-- [Catalog: a name on a shared host keeps no domain rank](https://github.com/dreamshiftdev/dreamshift/pull/6106) on **dreamshiftdev/dreamshift**
-- [Speech: keep a cloud error whole at its 200-character limit](https://github.com/dreamshiftdev/dreamshift/pull/5562) on **dreamshiftdev/dreamshift**
+- [fix(acp): abort the turn immediately when close() lands mid-prompt](https://github.com/OpenHands/software-agent-sdk/pull/4334) on **OpenHands/software-agent-sdk**
+- [Bug reports: refuse summary offers from another chat's agent](https://github.com/dreamshiftdev/dreamshift/pull/7041) on **dreamshiftdev/dreamshift**
+- [Bug reports: start the GitHub report chat under the person who asked](https://github.com/dreamshiftdev/dreamshift/pull/6918) on **dreamshiftdev/dreamshift**
+- [Approval cards: skip cards hidden or decided while the check runs](https://github.com/dreamshiftdev/dreamshift/pull/6788) on **dreamshiftdev/dreamshift**
+- [Archive pages: use the viewer view like the Archive counts](https://github.com/dreamshiftdev/dreamshift/pull/6790) on **dreamshiftdev/dreamshift**
+- [Phone list: strip internal task fields after sessionId is removed](https://github.com/dreamshiftdev/dreamshift/pull/6786) on **dreamshiftdev/dreamshift**
 <!-- prs:end -->
 
 <p align="center">
