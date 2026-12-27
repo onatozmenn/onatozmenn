@@ -19,9 +19,10 @@ together.
 
 That internship made me want to go deeper, so I did: I wrote Deed, a programming
 language in Rust, built Muddei and the projects below, and started fixing things
-in other people's code. Since then 75 of my pull requests have been merged
-across 17 open-source projects, including OpenHands, Docker's agent runtime,
-taskdesk and Multipass.
+in other people's code. Since then <!-- merged:external -->420<!-- /merged -->
+of my pull requests have been merged across
+<!-- projects:external -->17<!-- /projects --> open-source projects, including
+OpenHands, Docker's agent runtime, dreamshift and Multipass.
 
 In 2026 I went back to Microsoft for a second internship, this time building
 agent solutions with the Microsoft 365 Agents Toolkit and Copilot Chat. Most of
@@ -76,13 +77,15 @@ reading the code and noticing that one path handles a case and its sibling does
 not.
 
 - **[OpenHands](https://github.com/search?q=author%3Aonatozmenn+org%3AOpenHands+type%3Apr+is%3Amerged)**:
-  17 merged PRs across `OpenHands`, `software-agent-sdk`, `extensions` and
-  `docs`. The work is mostly agent lifecycle and failure handling: keeping a
+  <!-- merged:openhands -->19<!-- /merged --> merged PRs across
+  <!-- repo-list:org:OpenHands -->`OpenHands`, `software-agent-sdk`, `extensions` and `docs`<!-- /repo-list -->.
+  The work is mostly agent lifecycle and failure handling: keeping a
   conversation alive when an MCP server fails to start, failing closed when
   `settings.json` cannot be read, adding a stop operation for a single Bash
   command, forwarding ACP data-dir isolation, shipping the browser recording
   helpers in the Python wheel, and prompt-based evaluation for hooks.
-- **[taskdesk](https://github.com/taskdeskdev/taskdesk)**: 37 merged PRs in
+- **<!-- repo:dreamshiftdev/dreamshift -->[dreamshift](https://github.com/dreamshiftdev/dreamshift)<!-- /repo -->**:
+  <!-- merged:dreamshiftdev/dreamshift -->341<!-- /merged --> merged PRs since
   December 2026. The fixes are small and concrete: non-UTF-8 files open as
   binary instead of lossy text, an emoji before a search match no longer shifts
   the highlight, IME composition no longer closes the New group in to-dos, a
@@ -90,23 +93,20 @@ not.
   zone, handover carries open to-dos and worker tasks to the new owner, and
   contact suggestions find accented names typed without accents. I also added
   unit tests for several helpers in `kit/lib`.
-- **[docker/docker-agent](https://github.com/docker/docker-agent)**: 5 merged
-  PRs, including persisting sub-sessions alongside existing session rows,
-  treating `run_skill` as a delegation wrapper, adding API flavor
-  classification to the provider catalog, and opt-in compatibility probes for
-  message merging.
-- **[modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk/pull/1049)**:
+- **<!-- repo:docker/docker-agent -->[docker-agent](https://github.com/docker/docker-agent)<!-- /repo -->**:
+  <!-- merged:docker/docker-agent -->5<!-- /merged --> merged PRs, including
+  persisting sub-sessions alongside existing session rows, treating `run_skill`
+  as a delegation wrapper, adding API flavor classification to the provider
+  catalog, and opt-in compatibility probes for message merging.
+- **[<!-- repo-name:modelcontextprotocol/rust-sdk -->rust-sdk<!-- /repo-name -->](https://github.com/modelcontextprotocol/rust-sdk/pull/1049)**:
   bounded the incoming line buffer in `AsyncRwTransport`, so an unterminated
   line cannot exhaust memory.
-- **[canonical/multipass](https://github.com/canonical/multipass/pull/5096)**:
+- **[<!-- repo-name:canonical/multipass -->multipass<!-- /repo-name -->](https://github.com/canonical/multipass/pull/5096)**:
   added wildcard support to instance-to-host transfers in C++.
-- Smaller merged fixes landed in
-  [elastic/cli](https://github.com/elastic/cli/pull/690),
-  [Haystack](https://github.com/deepset-ai/haystack/pull/12155),
-  [astron-agent](https://github.com/iflytek/astron-agent/pull/1552),
-  [praxis-proxy/ai](https://github.com/praxis-proxy/ai/pull/438) and
-  [Glorisk](https://github.com/zeynepdorukk/Glorisk/pull/2). I also have open
-  PRs in LiteLLM and elastic/cli.
+<!-- other-prs:start -->
+- Other merged PRs landed in [zeynepdorukk/Glorisk](https://github.com/zeynepdorukk/Glorisk) (41), [EfeDurmaz16/MoviesMicroservices](https://github.com/EfeDurmaz16/MoviesMicroservices) (3), [iflytek/astron-agent](https://github.com/iflytek/astron-agent) (2), [praxis-proxy/ai](https://github.com/praxis-proxy/ai) (2), [christopherkarani/ryk](https://github.com/christopherkarani/ryk) (1), [deepset-ai/haystack](https://github.com/deepset-ai/haystack) (1), [egoist/waku](https://github.com/egoist/waku) (1), [elastic/cli](https://github.com/elastic/cli) (1) and [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (1).
+- I also have open PRs in [linedesk/linedesk](https://github.com/linedesk/linedesk) (5), [BerriAI/litellm](https://github.com/BerriAI/litellm) (3), [elastic/cli](https://github.com/elastic/cli) (3), [dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift) (2), [OpenHands/software-agent-sdk](https://github.com/OpenHands/software-agent-sdk) (2), [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) (1) and [OpenHands/automation](https://github.com/OpenHands/automation) (1).
+<!-- other-prs:end -->
 
 ### Tools
 
