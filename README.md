@@ -121,12 +121,12 @@ PostgreSQL, Docker, MCP and Azure OpenAI.
 ### Recent open-source pull requests
 
 <!-- prs:start -->
-- [fix(acp): abort the turn immediately when close() lands mid-prompt](https://github.com/OpenHands/software-agent-sdk/pull/4334) on **OpenHands/software-agent-sdk**
-- [Bug reports: refuse summary offers from another chat's agent](https://github.com/dreamshiftdev/dreamshift/pull/7041) on **dreamshiftdev/dreamshift**
-- [Bug reports: start the GitHub report chat under the person who asked](https://github.com/dreamshiftdev/dreamshift/pull/6918) on **dreamshiftdev/dreamshift**
-- [Approval cards: skip cards hidden or decided while the check runs](https://github.com/dreamshiftdev/dreamshift/pull/6788) on **dreamshiftdev/dreamshift**
-- [Archive pages: use the viewer view like the Archive counts](https://github.com/dreamshiftdev/dreamshift/pull/6790) on **dreamshiftdev/dreamshift**
-- [Phone list: strip internal task fields after sessionId is removed](https://github.com/dreamshiftdev/dreamshift/pull/6786) on **dreamshiftdev/dreamshift**
+- [Undo: a queued message sent while its files uploaded is still taken back, with its files](https://github.com/dreamshiftdev/dreamshift/pull/8399) on **dreamshiftdev/dreamshift**
+- [Notifications: allowing or blocking the site updates App's notification state again](https://github.com/dreamshiftdev/dreamshift/pull/8235) on **dreamshiftdev/dreamshift**
+- [Notifications: clicking a teammate notification opens that chat, like a Needs you one](https://github.com/dreamshiftdev/dreamshift/pull/8186) on **dreamshiftdev/dreamshift**
+- [Fix blank production site and harden org/API access](https://github.com/zeynepdorukk/Glorisk/pull/41) on **zeynepdorukk/Glorisk**
+- [Sidebar: hiding Later or Scheduled also hides its bottom drawer](https://github.com/dreamshiftdev/dreamshift/pull/7956) on **dreamshiftdev/dreamshift**
+- [Inbox: New mail reads the currently selected channel when it opens](https://github.com/dreamshiftdev/dreamshift/pull/7947) on **dreamshiftdev/dreamshift**
 <!-- prs:end -->
 
 <p align="center">
