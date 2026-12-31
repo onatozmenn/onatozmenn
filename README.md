@@ -121,12 +121,12 @@ PostgreSQL, Docker, MCP and Azure OpenAI.
 ### Recent open-source pull requests
 
 <!-- prs:start -->
+- [Dictation: find the Apple Speech helper built after the service started](https://github.com/dreamshiftdev/dreamshift/pull/8699) on **dreamshiftdev/dreamshift**
+- [Folder auto: find explicitly named folders whose path contains a space](https://github.com/dreamshiftdev/dreamshift/pull/8603) on **dreamshiftdev/dreamshift**
 - [Undo: a queued message sent while its files uploaded is still taken back, with its files](https://github.com/dreamshiftdev/dreamshift/pull/8399) on **dreamshiftdev/dreamshift**
 - [Notifications: allowing or blocking the site updates App's notification state again](https://github.com/dreamshiftdev/dreamshift/pull/8235) on **dreamshiftdev/dreamshift**
 - [Notifications: clicking a teammate notification opens that chat, like a Needs you one](https://github.com/dreamshiftdev/dreamshift/pull/8186) on **dreamshiftdev/dreamshift**
 - [Fix blank production site and harden org/API access](https://github.com/zeynepdorukk/Glorisk/pull/41) on **zeynepdorukk/Glorisk**
-- [Sidebar: hiding Later or Scheduled also hides its bottom drawer](https://github.com/dreamshiftdev/dreamshift/pull/7956) on **dreamshiftdev/dreamshift**
-- [Inbox: New mail reads the currently selected channel when it opens](https://github.com/dreamshiftdev/dreamshift/pull/7947) on **dreamshiftdev/dreamshift**
 <!-- prs:end -->
 
 <p align="center">
