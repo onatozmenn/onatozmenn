@@ -19,7 +19,7 @@ together.
 
 That internship made me want to go deeper, so I did: I wrote Deed, a programming
 language in Rust, built Muddei and the projects below, and started fixing things
-in other people's code. Since then <!-- merged:external -->423<!-- /merged -->
+in other people's code. Since then <!-- merged:external -->424<!-- /merged -->
 of my pull requests have been merged across
 <!-- projects:external -->17<!-- /projects --> open-source projects, including
 OpenHands, Docker's agent runtime, dreamshift and Multipass.
@@ -85,7 +85,7 @@ not.
   command, forwarding ACP data-dir isolation, shipping the browser recording
   helpers in the Python wheel, and prompt-based evaluation for hooks.
 - **<!-- repo:dreamshiftdev/dreamshift -->[dreamshift](https://github.com/dreamshiftdev/dreamshift)<!-- /repo -->**:
-  <!-- merged:dreamshiftdev/dreamshift -->344<!-- /merged --> merged PRs since
+  <!-- merged:dreamshiftdev/dreamshift -->345<!-- /merged --> merged PRs since
   December 2026. The fixes are small and concrete: non-UTF-8 files open as
   binary instead of lossy text, an emoji before a search match no longer shifts
   the highlight, IME composition no longer closes the New group in to-dos, a
@@ -105,7 +105,7 @@ not.
   added wildcard support to instance-to-host transfers in C++.
 <!-- other-prs:start -->
 - Other merged PRs landed in [zeynepdorukk/Glorisk](https://github.com/zeynepdorukk/Glorisk) (41), [EfeDurmaz16/MoviesMicroservices](https://github.com/EfeDurmaz16/MoviesMicroservices) (3), [iflytek/astron-agent](https://github.com/iflytek/astron-agent) (2), [praxis-proxy/ai](https://github.com/praxis-proxy/ai) (2), [christopherkarani/ryk](https://github.com/christopherkarani/ryk) (1), [deepset-ai/haystack](https://github.com/deepset-ai/haystack) (1), [egoist/waku](https://github.com/egoist/waku) (1), [elastic/cli](https://github.com/elastic/cli) (1) and [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (1).
-- I also have open PRs in [linedesk/linedesk](https://github.com/linedesk/linedesk) (5), [BerriAI/litellm](https://github.com/BerriAI/litellm) (3), [elastic/cli](https://github.com/elastic/cli) (3), [OpenHands/software-agent-sdk](https://github.com/OpenHands/software-agent-sdk) (2), [dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift) (1), [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) (1) and [OpenHands/automation](https://github.com/OpenHands/automation) (1).
+- I also have open PRs in [linedesk/linedesk](https://github.com/linedesk/linedesk) (5), [BerriAI/litellm](https://github.com/BerriAI/litellm) (3), [elastic/cli](https://github.com/elastic/cli) (3), [dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift) (2), [OpenHands/software-agent-sdk](https://github.com/OpenHands/software-agent-sdk) (2), [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) (1) and [OpenHands/automation](https://github.com/OpenHands/automation) (1).
 <!-- other-prs:end -->
 
 ### Tools
